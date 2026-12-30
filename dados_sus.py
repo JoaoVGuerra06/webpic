@@ -98,60 +98,60 @@ QUALIDADE_DADOS = {
     "tenecteplase_50mg":                "precario",
 }
 
-BASE = "https://raw.githubusercontent.com/JoaoVGuerra06/PesquisaDataSus/main/"
+BASE = __file__.replace("dados_sus.py", "dados/")
 
 PROCEDIMENTOS_CONFIG = {
     "apoio_matricial_trabalhador": {
         "label": "Apoio Matricial em Saúde do Trabalhador",
-        "url": BASE + "APOIO%20MATRICIAL%20EM%20SAUDE%20DO%20TRABALHADOR%20NA%20ATENCAO%20ESPECIALIZADA%2C%20URGENCIA%20E%20EMERGENCIA/apoiomatricialemsaudedotrabalhador.csv",
+        "url": BASE + "apoiomatricialemsaudedotrabalhador.csv",
     },
     "urgencia_observacao_24h": {
         "label": "Atendimento de Urgência com Observação até 24h (Atenção Especializada)",
-        "url": BASE + "ATENDIMENTO%20DE%20URGENCIA%20Com%20OBSERVACAO%20ATE%2024%20HORAS%20EM%20ATENCAO%20ESPECIALIZADA/atendimentodeurgenciacomatencaode24horas.csv",
+        "url": BASE + "atendimentodeurgenciacomatencaode24horas.csv",
     },
     "urgencia_atencao_basica": {
         "label": "Atendimento de Urgência em Atenção Básica",
-        "url": BASE + "ATENDIMENTO%20DE%20URGENCIA%20EM%20ATENCAO%20BASICA/atendimentodeurgenciaematencaobasica.csv",
+        "url": BASE + "atendimentodeurgenciaematencaobasica.csv",
     },
     "urgencia_atencao_especializada": {
         "label": "Atendimento de Urgência em Atenção Especializada",
-        "url": BASE + "ATENDIMENTO%20DE%20URGENCIA%20EM%20ATENCAO%20ESPECIALIZADA/atendimentodeurgenciaematencaoespecializada.csv",
+        "url": BASE + "atendimentodeurgenciaematencaoespecializada.csv",
     },
     "urgencia_observacao_8h": {
         "label": "Atendimento de Urgência em Atenção Primária com Observação até 8h",
-        "url": BASE + "ATENDIMENTO%20DE%20URGENCIA%20EM%20ATENCAO%20PRIMARIA%20COM%20OBSERVACAO%20ATE%208%20HORAS/atendimentodeurgenciaematencaoprimariacomobservacaodeate8horas.csv",
+        "url": BASE + "atendimentodeurgenciaematencaoprimariacomobservacaodeate8horas.csv",
     },
     "urgencia_remocao": {
         "label": "Atendimento de Urgência em Atenção Primária com Remoção",
-        "url": BASE + "ATENDIMENTO%20DE%20URGENCIA%20EM%20ATENCAO%20PRIMARIA%20COM%20REMOCAO/atendimentodeurgenciacomremocao.csv",
+        "url": BASE + "atendimentodeurgenciacomremocao.csv",
     },
     "urgencia_pequeno_queimado": {
         "label": "Atendimento de Urgência em Pequeno Queimado",
-        "url": BASE + "ATENDIMENTO%20DE%20URGENCIA%20EM%20PEQUENO%20QUEIMADO/atendimentodeurgenciaempequenoqueimado.csv",
+        "url": BASE + "atendimentodeurgenciaempequenoqueimado.csv",
     },
     "matriciamento_pontos_atencao": {
         "label": "Matriciamento de Equipes dos Pontos de Atenção da Urgência e Emergência",
-        "url": BASE + "MATRICIAMENTO%20DE%20EQUIPES%20DOS%20PONTOS%20DE%20ATENCAO%20DA%20URGENCIA%20E%20EMERGENCIA%2C%20E%20DOS%20SERVICOS%20HOSPITAL/matriciamentodeequipesdospontosdeatencao.csv",
+        "url": BASE + "matriciamentodeequipesdospontosdeatencao.csv",
     },
     "regulacao_samu_192": {
         "label": "Regulação Médica de Urgência da Central SAMU 192 com Acionamento de Múltiplos Meios",
-        "url": BASE + "REGULACAO%20MEDICA%20DE%20URGENCIA%20DA%20CENTRAL%20SAMU%20192%20Com%20ACIONAMENTO%20DE%20MULTIPLOS%20MEIOS/regulacaomedicadeurgencia192.csv",
+        "url": BASE + "regulacaomedicadeurgencia192.csv",
     },
     "samu_192_com_orientacao": {
         "label": "SAMU 192: Atendimento com Orientação",
-        "url": BASE + "SAMU%20192%3A%20ATENDIMENTO%20DAS%20CHAMADAS%20RECEBIDAS%20PELA%20CENTRAL%20DE%20REGULACAO%20DAS%20URGENCIAS%20COM%20ORIENTAC/samu192comorientac.csv",
+        "url": BASE + "samu192comorientac.csv",
     },
     "samu_192_regulacao": {
         "label": "SAMU 192: Atendimento das Chamadas Recebidas pela Central de Regulação das Urgências",
-        "url": BASE + "SAMU%20192%3AATENDIMENTO%20DAS%20CHAMADAS%20RECEBIDAS%20PELA%20CENTRAL%20DE%20REGULACAO%20DAS%20URGENCIAS/samu192regulacaodasurgencias.csv",
+        "url": BASE + "samu192regulacaodasurgencias.csv",
     },
     "tenecteplase_40mg": {
         "label": "Tenecteplase 40mg Injetável – Uso nas Urgências Pré-Hospitalares",
-        "url": BASE + "TENECTEPLASE%2040%20MG%20INJETAVEL%20(POR%20FRASCO%20AMPOLA)%20DE%20USO%20NAS%20URGENCIAS%20PRE-HOSPITALARES/tenecteplase40.csv",
+        "url": BASE + "tenecteplase40.csv",
     },
     "tenecteplase_50mg": {
         "label": "Tenecteplase 50mg Injetável – Uso nas Urgências Pré-Hospitalares",
-        "url": BASE + "TENECTEPLASE%2050%20MG%20INJETAVEL%20(POR%20FRASCO%20AMPOLA)%20DE%20USO%20NAS%20URGENCIAS%20PRE-HOSPITALARES/tenecteplase50.csv",
+        "url": BASE + "tenecteplase50.csv",
     },
 }
 
