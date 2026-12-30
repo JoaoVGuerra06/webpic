@@ -32,4 +32,4 @@ python app.py
 Abra http://127.0.0.1:5000
 
 ## Autor
-João Vítor F. Guerra. [ORIENTADOR E INSTITUIÇÃO]
+João Vítor F. Guerra. [Orientado pela Professora Carla J. Machado da Faculdade de Medicina da UFMG]
