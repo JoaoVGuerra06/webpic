@@ -2,7 +2,7 @@
 
 Plataforma web para explorar a produção de procedimentos de urgência e emergência do SUS nas capitais brasileiras. Desenvolvida como projeto de iniciação científica.
 
-**Acesse:** [COLOQUE O LINK DO RENDER]
+**Acesse:** https://webpic-yz0m.onrender.com
 
 ![Tela do projeto](docs/print.png)
 
@@ -24,8 +24,6 @@ Os dados do SUS são públicos, mas difíceis de explorar para quem não program
 - Um registro não equivale a uma pessoa atendida.
 - Ausência de registro não significa ausência de atendimento.
 - A população de cada capital é a mesma em todos os anos.
-- O mapa colore cada estado com o valor **da sua capital**, não do estado inteiro.
-
 ## Como rodar
 ```bash
 pip install -r requirements.txt
